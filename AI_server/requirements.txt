@@ -63,7 +63,7 @@ pyparsing==3.1.2
 pyrubberband==0.3.0
 PySoundFile==0.9.0.post1
 python-dateutil==2.9.0.post0
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 regex==2023.12.25
 requests==2.31.0
 requests-oauthlib==2.0.0
